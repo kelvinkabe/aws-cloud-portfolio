@@ -1,4 +1,4 @@
-const apiUrl = "https://76jjg8qm4m.execute-api.eu-west-2.amazonaws.com/chat";
+const apiUrl = "/chat";
 
 const chatbotToggle = document.getElementById("chatbot-toggle");
 const chatbotBox = document.getElementById("chatbot-box");
