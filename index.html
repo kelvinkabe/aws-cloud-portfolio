@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -17,6 +18,7 @@
     <title>Kelvin Onyeogu | Cloud Infrastructure Engineer</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
 </head>
 
 <body>
@@ -399,33 +401,203 @@
         </p>
 
     </footer>
-<div class="chatbot-container">
-    <button id="chatbot-toggle" class="chatbot-toggle">AI Assistant</button>
 
-    <div id="chatbot-box" class="chatbot-box hidden">
-        <div class="chatbot-header">
-            <h3>Kelvin's AI Assistant</h3>
-            <button id="chatbot-close" class="chatbot-close">&times;</button>
-        </div>
 
-        <div id="chatbot-messages" class="chatbot-messages">
-            <div class="bot-message">
-                Hello! Ask me about Kelvin’s AWS certifications, projects, technical skills or experience.
-            </div>
-        </div>
+    <!-- AI CAREER ASSISTANT -->
 
-        <div class="chatbot-input-area">
-            <input
-                type="text"
-                id="chatbot-input"
-                placeholder="Ask a question..."
+    <div class="chatbot-container">
+
+        <button
+            id="chatbot-toggle"
+            class="chatbot-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="chatbot-box"
+        >
+
+            <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
             >
-            <button id="chatbot-send">Send</button>
-        </div>
-    </div>
-</div>
+                <rect x="4" y="7" width="16" height="13" rx="4"/>
+                <path d="M12 3v4M8 16h8M2 11v5M22 11v5"/>
+                <circle cx="9" cy="12" r=".8"/>
+                <circle cx="15" cy="12" r=".8"/>
+            </svg>
 
-<script src="chatbot.js"></script>
+            AI Assistant
+
+        </button>
+
+        <section
+            id="chatbot-box"
+            class="chatbot-box hidden"
+            aria-labelledby="chatbot-title"
+        >
+
+            <div class="chatbot-header">
+
+                <div class="chatbot-avatar">
+
+                    <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <rect x="4" y="7" width="16" height="13" rx="4"/>
+                        <path d="M12 3v4M8 16h8M2 11v5M22 11v5"/>
+                        <circle cx="9" cy="12" r=".8"/>
+                        <circle cx="15" cy="12" r=".8"/>
+                    </svg>
+
+                </div>
+
+                <div>
+
+                    <h3 id="chatbot-title">
+                        Kelvin's AI Career Assistant
+                    </h3>
+
+                    <p>Powered by Amazon Bedrock</p>
+
+                </div>
+
+                <button
+                    id="chatbot-close"
+                    class="chatbot-close"
+                    type="button"
+                    aria-label="Close AI assistant"
+                >
+                    &times;
+                </button>
+
+            </div>
+
+            <div
+                id="chatbot-messages"
+                class="chatbot-messages"
+                role="log"
+                aria-live="polite"
+                aria-relevant="additions"
+            >
+
+                <div class="bot-message">
+                    Hello! Welcome to Kelvin's professional portfolio.
+                    I'm his AI career assistant. Ask me about his
+                    experience, qualifications or technical projects.
+                </div>
+
+                <div class="chatbot-suggestions">
+
+                    <p>What would you like to explore?</p>
+
+                    <button
+                        type="button"
+                        data-question="Summarise Kelvin's professional experience and key achievements."
+                    >
+                        Professional experience
+                    </button>
+
+                    <button
+                        type="button"
+                        data-question="Tell me about Kelvin's AWS cloud projects."
+                    >
+                        AWS cloud projects
+                    </button>
+
+                    <button
+                        type="button"
+                        data-question="What certifications and qualifications does Kelvin hold?"
+                    >
+                        Certifications and qualifications
+                    </button>
+
+                    <button
+                        type="button"
+                        data-question="Explain Kelvin's networking and Linux troubleshooting experience."
+                    >
+                        Networking and Linux expertise
+                    </button>
+
+                </div>
+
+            </div>
+
+            <nav
+                class="chatbot-links"
+                aria-label="Professional links"
+            >
+
+                <a
+                    href="documents/kelvin_Onyeogu__CV.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View CV
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/ebuka-kelvin-onyeogu"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LinkedIn
+                </a>
+
+                <a
+                    href="https://github.com/kelvinkabe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                </a>
+
+            </nav>
+
+            <form
+                id="chatbot-form"
+                class="chatbot-input-area"
+            >
+
+                <input
+                    id="chatbot-input"
+                    type="text"
+                    maxlength="1000"
+                    aria-label="Your question"
+                    placeholder="Ask a question..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button
+                    id="chatbot-send"
+                    type="submit"
+                >
+                    Send
+                </button>
+
+            </form>
+
+            <p class="chatbot-note">
+                AI responses may contain errors.
+                Please avoid sharing personal information.
+            </p>
+
+        </section>
+
+    </div>
+
+    <script src="chatbot.js"></script>
+
 </body>
 
 </html>
