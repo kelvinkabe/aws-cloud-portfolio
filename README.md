@@ -94,7 +94,7 @@ Implemented an automated deployment pipeline using GitHub Actions.
 ---
 
 ## System Architecture
-
+![AWS Cloud Portfolio and Generative AI Architecture](architecture/aws-portfolio-architecture.png)
 ```text
                     Website Visitors
                            |
